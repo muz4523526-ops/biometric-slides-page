@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Biometric Attendance — Slides & Video</title>
+  <meta name="description" content="Embedded Google Slides and Google Drive video.">
+  <style>
+    body { font-family: system-ui, -apple-system, Arial; margin:0; padding:18px; background:#f6f8ff; color:#0b1220; }
+    .wrap { max-width:980px; margin:0 auto; background:#fff; border-radius:10px; padding:16px; box-shadow:0 6px 24px rgba(10,20,60,0.06); }
+    h1 { font-size:1.25rem; margin:0 0 8px 0; }
+    p.lead { margin:0 0 14px 0; color:#475569; }
+    .row { display:grid; grid-template-columns:1fr; gap:12px; }
+    @media(min-width:900px){ .row { grid-template-columns: 1fr 420px; } }
+    .card { background:#fbfdff; border-radius:8px; padding:10px; border:1px solid rgba(15,30,80,0.03); }
+    .embed { width:100%; height:0; padding-top:56.25%; position:relative; border-radius:8px; overflow:hidden; background:#000; }
+    .embed iframe, .embed video { position:absolute; top:0; left:0; width:100%; height:100%; border:0; }
+    .actions { margin-top:12px; display:flex; gap:8px; flex-wrap:wrap; }
+    .btn { display:inline-block; padding:10px 12px; background:#2b6cb0; color:#fff; text-decoration:none; border-radius:8px; font-weight:600; }
+    .muted { color:#667085; font-size:0.95rem; }
+    small.note { display:block; margin-top:8px; color:#8591a8; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Biometric Attendance — Slides & Video</h1>
+    <p class="lead">Embedded presentation and video. Tap to open Slides or play the video.</p>
+
+    <div class="row">
+      <div class="card">
+        <div style="font-weight:700;margin-bottom:8px">Presentation</div>
+
+        <div class="embed">
+          <iframe
+            src="https://docs.google.com/presentation/d/1p8TvpY8mHSm3w9zRExSXKu5EFORIe5jf/embed?start=false&loop=false&delayms=3000"
+            allowfullscreen allow="autoplay">
+          </iframe>
+        </div>
+
+        <div class="actions">
+          <a class="btn" href="https://docs.google.com/presentation/d/1p8TvpY8mHSm3w9zRExSXKu5EFORIe5jf/edit?usp=sharing"
+             target="_blank" rel="noopener">Open Slides</a>
+        </div>
+
+        <small class="note">Ensure the Slides permission is set to "Anyone with the link can view".</small>
+      </div>
+
+      <div class="card">
+        <div style="font-weight:700;margin-bottom:8px">Video (Google Drive)</div>
+
+        <div class="embed">
+          <iframe 
+            src="https://drive.google.com/file/d/1bPJ8uHjTORXgZBzc6Y_CiRX1lFkOdK7u/preview"
+            allow="autoplay; encrypted-media" allowfullscreen>
+          </iframe>
+        </div>
+
+        <div class="actions">
+          <a class="btn"
+             href="https://drive.google.com/file/d/1bPJ8uHjTORXgZBzc6Y_CiRX1lFkOdK7u/view?usp=sharing"
+             target="_blank" rel="noopener">Open in Drive</a>
+
+          <a class="btn" style="background:#0f766e"
+             href="https://drive.google.com/uc?export=download&id=1bPJ8uHjTORXgZBzc6Y_CiRX1lFkOdK7u">
+             Download Video
+          </a>
+        </div>
+
+        <small class="note muted">If the preview doesn’t play on some phones, press “Open in Drive”.</small>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
